@@ -1,4 +1,6 @@
-
+# Sudoku
+* [Project description](https://github.com/alj28/sudoku/blob/2-setting-up-wiki-page-for-documentation/documentation/project_description.md)
+* [Getting started](https://github.com/alj28/sudoku/blob/2-setting-up-wiki-page-for-documentation/documentation/how_to_run.md)
 
 ## Backend
 * [Description](https://github.com/alj28/sudoku/blob/2-setting-up-wiki-page-for-documentation/documentation/backend_description.md)
